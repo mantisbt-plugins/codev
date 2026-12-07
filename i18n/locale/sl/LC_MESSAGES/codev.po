@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: CodevTT\n"
 "Report-Msgid-Bugs-To: translatewiki.net\n"
 "POT-Creation-Date: 2024-02-04 11:09+0100\n"
-"PO-Revision-Date: 2026-10-15 12:00:24+0000\n"
+"PO-Revision-Date: 2026-12-07 12:00:18+0000\n"
 "Language: sl\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -2364,7 +2364,7 @@ msgstr ""
 
 #. tpl/doc.html
 msgid "Documentation is available at "
-msgstr ""
+msgstr "Dokumentacija je na voljo na "
 
 #. tpl/doc.html
 msgid "CodevTT Documentation"
