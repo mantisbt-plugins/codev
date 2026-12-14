@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: CodevTT\n"
 "Report-Msgid-Bugs-To: translatewiki.net\n"
 "POT-Creation-Date: 2024-02-04 11:09+0100\n"
-"PO-Revision-Date: 2026-10-15 12:00:22+0000\n"
+"PO-Revision-Date: 2026-12-14 12:00:16+0000\n"
 "Language: hu\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -248,7 +248,7 @@ msgstr "Projekt"
 #: reports/export_odt_ajax.php:32 reports/export_odt_ajax.php:61
 #: smarty_tools_ajax.php:46
 msgid "(all)"
-msgstr ""
+msgstr "(mind)"
 
 #. tpl/timetracking_lite.html
 #. tpl/edit_jobs.html
@@ -259,7 +259,7 @@ msgstr ""
 #. tpl/gantt.html
 #. plugins/BlogPlugin/BlogPlugin.html
 msgid "OK"
-msgstr ""
+msgstr "OK"
 
 #. tpl/timetracking_lite.html
 #. tpl/user_info.html
@@ -274,7 +274,7 @@ msgstr ""
 #. plugins/UserTeamList/UserTeamList.html
 #. plugins/BlogPlugin/BlogPlugin.html
 msgid "Cancel"
-msgstr ""
+msgstr "Mégse"
 
 #. tpl/timetracking_lite.html
 #. tpl/servicecontract_edit.html
@@ -297,7 +297,7 @@ msgstr "Törlés"
 #. tpl/issue_info.html
 #. plugins/UserTeamList/UserTeamList.html
 msgid "Update"
-msgstr ""
+msgstr "Frissítés"
 
 #. tpl/timetracking_lite.html
 #. tpl/user_info.html
@@ -334,7 +334,7 @@ msgstr "Munka"
 #. T_('Priority').':<strong>'.$scheduledTask->getPriorityName().'</strong>,&nbsp; '.
 #. T_('Severity').':<strong>'.$scheduledTask->getSeverityName().'</strong>';
 msgid "Duration"
-msgstr ""
+msgstr "Időtartam"
 
 #. tpl/timetracking_lite.html
 #. tpl/time_tracking.html
